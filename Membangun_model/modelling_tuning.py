@@ -46,8 +46,8 @@ def proses_latih_lanjut_replika():
         
         with open(os.path.join(sub_folder_model, "model.pkl"), "wb") as f: pickle.dump(model_jawara, f)
         with open(os.path.join(sub_folder_model, "MLmodel"), "w") as f: f.write("artifact_path: model\nflavors:\n  python_function:\n    loader_module: mlflow.sklearn\n")
-        with open(os.path.join(sub_folder_model, "conda.yaml"), "w") as f: f.write("dependencies:\n  - python=3.12.7\n  - pip:\n    - mlflow==2.19.0\n")
-        with open(os.path.join(sub_folder_model, "python_env.yaml"), "w") as f: f.write("python: 3.12.7\n")
+        with open(os.path.join(sub_folder_model, "conda.yaml"), "w") as f: f.write("dependencies:\n  - python=3.10\n  - pip:\n    - mlflow==2.19.0\n")
+        with open(os.path.join(sub_folder_model, "python_env.yaml"), "w") as f: f.write("python: 3.10\n")
         with open(os.path.join(sub_folder_model, "requirements.txt"), "w") as f: f.write("mlflow==2.19.0\nscikit-learn\n")
         
         with open(os.path.join(wadah_sementara, "estimator.html"), "w") as f: f.write("<html><body>DecisionTreeClassifier Tuning Result</body></html>")

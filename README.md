@@ -404,7 +404,7 @@ Dockerfile
 yang menggunakan:
 
 ```text
-python:3.12-slim
+python:3.10-slim
 ```
 
 Dependencies utama yang dipasang:
@@ -449,7 +449,7 @@ http://localhost:8080
 # 📂 Repository Structure
 
 ```text
-Workflow-CI/
+Customer-Churn-Mlops/
 │
 ├── .github/
 │   └── workflows/
@@ -483,8 +483,8 @@ Struktur repository tersebut menunjukkan pemisahan antara workflow automation, M
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/lyynx123/Workflow-CI.git
-cd Workflow-CI
+git clone https://github.com/lyynx123/Customer-Churn-Mlops.git
+cd Customer-Churn-Mlops
 ```
 
 ## 2. Masuk ke MLProject
@@ -537,7 +537,31 @@ karena project telah mendefinisikan entry point melalui file `MLproject`.
 
 ---
 
-# 📊 Evaluation
+# 📊 Dataset & Evaluasi Model
+
+## Dataset
+
+Dataset preprocessing yang digunakan berada di:
+
+```text
+MLProject/Customer_Churn_Dataset_preprocessing.csv
+```
+
+| Item | Nilai |
+| --- | --- |
+| Jumlah baris data | 7.043 |
+| Jumlah kolom | 31 (30 fitur + 1 target `Churn`) |
+
+## Perbandingan Metrik
+
+| Entry Point | Model | Accuracy | Macro F1-Score |
+| --- | --- | --- | --- |
+| `main` | `RandomForestClassifier` | `[ISI_DARI_DAGSHUB]` | `[ISI_DARI_DAGSHUB]` |
+| `tuning` | `DecisionTreeClassifier` + `GridSearchCV` | `[ISI_DARI_DAGSHUB]` | `[ISI_DARI_DAGSHUB]` |
+
+> Placeholder `[ISI_DARI_DAGSHUB]` diisi setelah metrik run `main` dan `tuning` diambil dari MLflow/DagsHub, karena output MLflow lokal tidak tersedia di repository.
+
+## Metrik Evaluasi
 
 Model dievaluasi menggunakan:
 
@@ -691,15 +715,15 @@ Dokumentasi tersebut dapat digunakan untuk melihat:
 
 ### GitHub Repository
 
-https://github.com/lyynx123/Workflow-CI
+https://github.com/lyynx123/Customer-Churn-Mlops
 
 ### GitHub Actions
 
-https://github.com/lyynx123/Workflow-CI/actions
+https://github.com/lyynx123/Customer-Churn-Mlops/actions
 
 ### ML Experiment Repository
 
-https://github.com/lyynx123/Eksperimen_SML
+https://github.com/lyynx123/Eksperimen_SML_Ahmad
 
 ### DagsHub
 

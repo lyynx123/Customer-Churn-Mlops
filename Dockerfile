@@ -1,5 +1,5 @@
-# Menggunakan pangkalan Python 3.12 yang resmi dan aman dari masalah pip lama
-FROM python:3.12-slim
+# Menggunakan pangkalan Python 3.10 yang resmi dan aman dari masalah pip lama
+FROM python:3.10-slim
 
 WORKDIR /app
 

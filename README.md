@@ -585,7 +585,7 @@ dan informasi F1-score juga disimpan dalam artifact:
 metric_info.json
 ```
 
-> Nilai metric tidak ditulis sebagai angka tetap di README karena hasil dapat berubah ketika eksperimen dijalankan kembali.
+> Angka pada tabel di atas adalah snapshot dari run terakhir di DagsHub dan dapat berubah jika eksperimen dijalankan kembali.
 
 ---
 

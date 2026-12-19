@@ -230,7 +230,7 @@ Sedangkan advanced experiment melakukan manual logging terhadap parameter dan me
 MLflow pada project diarahkan ke remote tracking server DagsHub:
 
 ```text
-https://dagshub.com/lyynx123/Workflow-CI.mlflow
+https://dagshub.com/lyynx123/Customer-Churn-Mlops.mlflow
 ```
 
 Dengan pendekatan ini, hasil eksperimen tidak hanya tersimpan secara lokal tetapi dapat dikirim ke remote tracking server.
@@ -556,10 +556,10 @@ MLProject/Customer_Churn_Dataset_preprocessing.csv
 
 | Entry Point | Model | Accuracy | Macro F1-Score |
 | --- | --- | --- | --- |
-| `main` | `RandomForestClassifier` | `[ISI_DARI_DAGSHUB]` | `[ISI_DARI_DAGSHUB]` |
-| `tuning` | `DecisionTreeClassifier` + `GridSearchCV` | `[ISI_DARI_DAGSHUB]` | `[ISI_DARI_DAGSHUB]` |
+| `main` | `RandomForestClassifier` | 0.8296 (training accuracy) | `[TIDAK_TERSEDIA]` |
+| `tuning` | `DecisionTreeClassifier` + `GridSearchCV` | 0.7835 | 0.7222 |
 
-> Placeholder `[ISI_DARI_DAGSHUB]` diisi setelah metrik run `main` dan `tuning` diambil dari MLflow/DagsHub, karena output MLflow lokal tidak tersedia di repository.
+> Metrik `main` berasal dari `training_accuracy_score` hasil MLflow autolog; script baseline belum mengevaluasi test set sehingga Accuracy test dan Macro F1-Score belum tersedia. Metrik `tuning` adalah metrik test dari run `Sesi_Manual_Log_Advanced` (`metric_info.json` di DagsHub).
 
 ## Metrik Evaluasi
 
@@ -727,7 +727,7 @@ https://github.com/lyynx123/Eksperimen_SML_Ahmad
 
 ### DagsHub
 
-https://dagshub.com/lyynx123/Workflow-CI
+https://dagshub.com/lyynx123/Customer-Churn-Mlops
 
 ---
 

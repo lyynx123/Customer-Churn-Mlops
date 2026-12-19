@@ -1,1 +1,1 @@
-https://dagshub.com/lyynx123/Workflow-CI/experiments#/
+https://dagshub.com/lyynx123/Customer-Churn-Mlops/experiments#/

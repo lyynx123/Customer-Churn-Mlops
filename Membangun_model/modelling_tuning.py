@@ -15,7 +15,7 @@ def proses_latih_lanjut_replika():
     os.environ["MLFLOW_TRACKING_PASSWORD"] = "a802de24b3eabb2baa0a949ace3c563c40cd30a7" 
     
     # Menembak langsung alamat server remote MLflow di awan DagsHub
-    mlflow.set_tracking_uri("https://dagshub.com/lyynx123/Workflow-CI.mlflow")
+    mlflow.set_tracking_uri("https://dagshub.com/lyynx123/Customer-Churn-Mlops.mlflow")
     mlflow.set_experiment("Eksperimen_Tuning_Advanced_Zudin")
     
     tabel_churn = data_sumber_churn.read_csv("Customer_Churn_Dataset_preprocessing.csv")

@@ -12,7 +12,7 @@ def proses_latih_murni_lokal():
     os.environ.pop("MLFLOW_RUN_ID", None)
     
     # Setel langsung ke cloud DagsHub agar server GitHub Actions bisa mengirim data
-    mlflow.set_tracking_uri("https://dagshub.com/lyynx123/Workflow-CI.mlflow")
+    mlflow.set_tracking_uri("https://dagshub.com/lyynx123/Customer-Churn-Mlops.mlflow")
     mlflow.set_experiment("Eksperimen_Dasar_Zudin")
     
     mlflow.sklearn.autolog()
